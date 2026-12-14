@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Loup-Garou Next Generation — ليلة في الحومة",
+  "short_name": "لو غارو",
+  "lang": "ar-TN",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09070d",
+  "theme_color": "#09070d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "description": "لعبة جماعية بالدارجة التونسية، من 4 إلى 50 لاعبا، بلا إنترنت.",
+  "orientation": "any",
+  "categories": [
+    "games",
+    "entertainment"
+  ]
+}
